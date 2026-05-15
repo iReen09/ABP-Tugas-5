@@ -17,12 +17,6 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        $user = User::factory()->create([
-            'name' => 'Admin iReen',
-            'email' => 'admin@mail.com',
-            'password' => bcrypt('password123'),
-        ]);
-
         $product = \App\Models\Product::create([
             'name' => 'Laptop ASUS ROG',
             'price' => 25000000,
